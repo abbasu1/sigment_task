@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Sigment",
+    "body": "Sigment is a lightweight, high-performance web framework designed for building efficient SPAs without the overhead of a virtual DOM. It uses fine-grained reactivity to update only what's necessary, ensuring your apps stay fast and responsive. In this article, we'll cover the basics of setting up a project and creating your first component.",
+    "createdAt": "2026-02-27T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "The Power of Reactive Fragments",
+    "body": "One of the standout features of Sigment is its use of reactive fragments. Unlike traditional frameworks that re-render entire component trees, Sigment allows you to define reactive blocks that update independently. This granular control leads to smoother transitions and a more predictable state management experience.",
+    "createdAt": "2026-02-27T12:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Minimalist Web Design Patterns",
+    "body": "In today's fast-paced digital world, minimalist design is more than just an aesthetic choice; it's a performance strategy. By focusing on essential content and reducing visual clutter, developers can create sites that load faster and provide a better user experience on mobile devices. Sigment's minimalist approach to routing and DOM manipulation fits perfectly with this philosophy.",
+    "createdAt": "2026-02-27T15:45:00Z"
+  }
+]
